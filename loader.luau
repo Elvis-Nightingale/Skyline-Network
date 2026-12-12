@@ -1,5 +1,6 @@
 local SUPPORTED_GAMES = {
     [139802517550914] = "https://raw.githubusercontent.com/Elvis-Nightingale/Skyline-Network/refs/heads/main/100%20Days%20at%20Sea.luau",
+    [126509999114328] = "https://raw.githubusercontent.com/Elvis-Nightingale/Skyline-Network/refs/heads/main/99%20Nights%20in%20the%20Forest.luau",
 }
 
 local NOTIFICATION_TITLE = "Skyline Network"
