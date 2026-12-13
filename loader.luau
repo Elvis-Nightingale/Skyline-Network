@@ -3,6 +3,7 @@ local SUPPORTED_GAMES = {
     [126509999114328] = "https://raw.githubusercontent.com/Elvis-Nightingale/Skyline-Network/refs/heads/main/99%20Nights%20in%20the%20Forest.luau",
     [80469437126309]  = "https://raw.githubusercontent.com/Elvis-Nightingale/Skyline-Network/refs/heads/main/MM2.luau",
     [127888232241302] = "https://raw.githubusercontent.com/Elvis-Nightingale/Skyline-Network/refs/heads/main/Anime%20Pixel%20Legends.luau",
+    [134649509355224] = "https://raw.githubusercontent.com/Elvis-Nightingale/Skyline-Network/refs/heads/main/Snipe%20For%20Animals.luau",
 }
 
 local NOTIFICATION_TITLE = "Skyline Network"
